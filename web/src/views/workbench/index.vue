@@ -30,7 +30,6 @@
         </template>
         <div flex flex-wrap justify-between>
           <n-card
-            v-for="i in 9"
             :key="i"
             class="mb-10 mt-10 w-300 cursor-pointer"
             hover:card-shadow

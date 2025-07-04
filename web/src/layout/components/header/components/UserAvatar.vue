@@ -28,7 +28,7 @@ const options = [
   {
     label: t('header.label_logout'),
     key: 'logout',
-    icon: renderIcon('mdi:exit-to-app', { size: '14px' }),
+    icon: renderIcon('mdi:exit-to-myapp', { size: '14px' }),
   },
 ]
 
